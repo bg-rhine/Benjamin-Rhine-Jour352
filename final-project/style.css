@@ -228,3 +228,112 @@ figcaption {
     font-size: 12px;
     color: var(--color-white);
 }
+
+#journey-sidebar {
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-sm);
+    border-right: 1px solid rgba(0, 0, 0, 0.1);
+    overflow-y: auto;
+}
+
+.sidebar-header {
+    text-align: center;
+    margin-bottom: var(--space-md);
+}
+
+.sidebar-label {
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.sidebar-map {
+    width: 100%;
+    margin-top: var(--space-sm);
+}
+
+.journey-timeline {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin-left: var(--space-xs);
+}
+
+.journey-timeline::before {
+    content: "";
+    position: absolute;
+    top: 14px;
+    bottom: 14px;
+    left: 4px;
+    width: 1px;
+    background-color: var(--color-accent);
+    opacity: 0.3;
+}
+
+.journey-stop {
+    position: relative;
+    display: block;
+    padding: 7px 0 7px 22px;
+    color: var(--color-text);
+    text-decoration: none;
+    font-size: 12px;
+    line-height: 1.5;
+    transition: color 0.3s;
+}
+
+.journey-stop::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: var(--color-accent);
+    transform: translateY(-50%);
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.journey-stop.active {
+    color: var(--color-highlight);
+    font-weight: 800;
+}
+
+.journey-stop.active::before {
+    background-color: var(--color-highlight);
+    transform: translateY(-50%) scale(1.4);
+}
+
+.journey-stop:hover {
+    color: var(--color-highlight);
+}
+
+.sidebar-stats {
+    display: flex;
+    flex-direction: column;
+    margin-top: auto;
+    padding-top: var(--space-md);
+    text-align: center;
+}
+
+.stat-value {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    line-height: 1.2;
+    color: var(--color-accent);
+}
+
+.stat-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: var(--space-sm);
+}
+
+@media (max-width: 767px) {
+    #journey-sidebar {
+        display: none;
+    }
+}
