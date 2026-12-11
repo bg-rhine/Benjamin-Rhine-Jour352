@@ -173,22 +173,6 @@ figcaption {
     line-height: 1.6;
 }
 
-.topper-button {
-    display: inline-block;
-    margin-top: var(--space-sm);
-    padding: 12px 24px;
-    border: 1px solid var(--color-white);
-    color: var(--color-white);
-    text-decoration: none;
-    font-size: 14px;
-    transition: background-color 0.3s, color 0.3s;
-}
-
-.topper-button:hover {
-    background-color: var(--color-white);
-    color: var(--color-text);
-}
-
 .topper-credit {
     position: absolute;
     bottom: var(--space-sm);
