@@ -1,0 +1,12 @@
+
+Compared to my original wireframe design, I changed many aspects of my website. The biggest change was my color choice, 
+which I decided was far too distracting in my earlier wireframe. I also decided to scrap the moving footer that would update 
+miles traveled as you scroll because the story itself was not organized chronologically. Instead of an updating footer, 
+I made “The Journey” section interactive with javascript so that it is clear where Rivera was as you reach each section. 
+Otherwise, much of my design is similar to the design of a feature story from a traditional media outlet.
+
+I used AI primarily to help me create the sidebar javascript, debug errors along the way and format my html, css and javascript with the 
+proper spacing. I also used AI to compile the information I gathered for each graph so that it was formatted correctly for datawrapper 
+(all of the information was gathered by me through his various social media, but ChatGPT transformed it into a file to import into datawrapper). 
+I also learned how to properly use :root in my css by asking ChatGPT, along with many other tips it had for making my css and html code more 
+consolidated.
