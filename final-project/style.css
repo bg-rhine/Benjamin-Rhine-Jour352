@@ -219,3 +219,12 @@ figcaption {
         padding: var(--space-md);
     }
 }
+
+.topper-credit {
+    position: absolute;
+    bottom: var(--space-sm);
+    right: var(--space-sm);
+    z-index: 2;
+    font-size: 12px;
+    color: var(--color-white);
+}
