@@ -18,80 +18,423 @@
 
 <body>
 
-<aside id="journey-sidebar">
+    <aside id="journey-sidebar">
 
-<div class="sidebar-header">
-    <span class="sidebar-label">The Journey</span>
-</div>
+        <div class="sidebar-header">
+            <span class="sidebar-label">The Journey</span>
+        </div>
 
-<nav class="journey-timeline" aria-label="Journey navigation">
-    <a href="#new-york" class="journey-stop active">New York</a>
-    <a href="#new-jersey" class="journey-stop">New Jersey</a>
-    <a href="#pennsylvania" class="journey-stop">Pennsylvania</a>
-    <a href="#west-virginia" class="journey-stop">West Virginia</a>
-    <a href="#ohio" class="journey-stop">Ohio</a>
-    <a href="#indiana" class="journey-stop">Indiana</a>
-    <a href="#illinois" class="journey-stop">Illinois</a>
-    <a href="#missouri" class="journey-stop">Missouri</a>
-    <a href="#kansas" class="journey-stop">Kansas</a>
-    <a href="#colorado" class="journey-stop">Colorado</a>
-    <a href="#utah" class="journey-stop">Utah</a>
-    <a href="#nevada" class="journey-stop">Nevada</a>
-    <a href="#california" class="journey-stop">California</a>
-</nav>
+        <nav class="journey-timeline" aria-label="Journey navigation">
+            <a href="#new-york" class="journey-stop">New York</a>
+            <a href="#new-jersey" class="journey-stop">New Jersey</a>
+            <a href="#pennsylvania" class="journey-stop">Pennsylvania</a>
+            <a href="#ohio" class="journey-stop">Ohio</a>
+            <a href="#indiana" class="journey-stop">Indiana</a>
+            <a href="#illinois" class="journey-stop">Illinois</a>
+            <a href="#missouri" class="journey-stop">Missouri</a>
+            <a href="#kansas" class="journey-stop">Kansas</a>
+            <a href="#colorado" class="journey-stop">Colorado</a>
+            <a href="#utah" class="journey-stop">Utah</a>
+            <a href="#nevada" class="journey-stop">Nevada</a>
+            <a href="#california" class="journey-stop">California</a>
+        </nav>
 
-<div class="sidebar-stats">
-    <span class="stat-value" id="distance-counter">0</span>
-    <span class="stat-label">Miles from Bronx</span>
+        <div class="sidebar-stats">
 
-    <span class="stat-value" id="day-counter">0</span>
-    <span class="stat-label">Days traveled</span>
-</div>
+            <span class="stat-value" id="distance-counter">—</span>
+            <span class="stat-label">Miles from Bronx</span>
 
-</aside>
+            <span class="stat-value" id="day-counter">149</span>
+            <span class="stat-label">Days traveled</span>
 
-<main id="main-content">
+        </div>
 
-<nav id="navigation">
-    <a class="nav-brand" href="#topper">Across America</a>
+    </aside>
 
-    <div class="nav-links">
-        <a href="#story">The Story</a>
-        <a href="#route">The Route</a>
-        <a href="#footer">Sources</a>
-    </div>
-</nav>
+    <main id="main-content">
 
-<header id="topper">
-    <img class="topper-image" src="images/topper.jpg" alt="A deserted road on U.S. Route 50 in Nevada">
+        <nav id="navigation">
 
-    <div class="container-fluid topper-content">
-    <div class="row">
-    <div class="col-12 col-lg-10 col-xl-9">
+            <a class="nav-brand" href="#topper">Across America</a>
 
-        <span class="topper-category">A Cross-Country Journey</span>
+            <div class="nav-links">
+                <a href="#story">The Story</a>
+                <a href="#route">The Route</a>
+                <a href="#footer">Sources</a>
+            </div>
 
-        <h1>He Felt Stuck in New York. So He Started Walking to California.</h1>
+        </nav>
 
-        <p class="topper-description">
-            A Bronx native who’d spent his whole life in the city left on foot in May.
-        </p>
+        <header id="topper">
 
-        <a href="#story" class="topper-button">
-            Explore the journey
-        </a>
+            <img class="topper-image" src="images/topper.jpg" alt="A deserted road on U.S. Route 50 in Nevada">
+
+            <div class="container-fluid topper-content">
+
+                <div class="row">
+
+                    <div class="col-12 col-lg-10 col-xl-9">
+
+                        <span class="topper-category">A Cross-Country Journey</span>
+
+                        <h1>He Felt Stuck in New York. So He Started Walking to California.</h1>
+
+                        <p class="topper-description">
+                            A Bronx native who’d spent his whole life in the city left on foot in May.
+                        </p>
+
+                        <a href="#story" class="topper-button">
+                            Explore the journey
+                        </a>
+
+                    </div>
+
+                </div>
 
             </div>
-        </div>
-    </div>
 
-<span class="topper-credit">
-    Photo: Intricate Explorer / Unsplash
-</span>
+            <span class="topper-credit">
+                Photo: Intricate Explorer / Unsplash
+            </span>
 
-</header>
+        </header>
 
         <article id="story">
+
+            <div class="container story-container">
+
+                <details class="mobile-journey">
+
+                    <summary>The Journey — jump to a state</summary>
+
+                    <nav aria-label="Mobile journey navigation">
+                        <a href="#new-york">New York</a>
+                        <a href="#new-jersey">New Jersey</a>
+                        <a href="#pennsylvania">Pennsylvania</a>
+                        <a href="#ohio">Ohio</a>
+                        <a href="#indiana">Indiana</a>
+                        <a href="#illinois">Illinois</a>
+                        <a href="#missouri">Missouri</a>
+                        <a href="#kansas">Kansas</a>
+                        <a href="#colorado">Colorado</a>
+                        <a href="#utah">Utah</a>
+                        <a href="#nevada">Nevada</a>
+                        <a href="#california">California</a>
+                    </nav>
+
+                </details>
+
+                <div class="article-attribution">
+
+                    <p class="author">By Dodai Stewart</p>
+                    <p>Nov. 5, 2026</p>
+                    <p>Originally published by <a href="https://www.nytimes.com/2026/11/05/nyregion/chantz-rivera-walk-across-america-ny-california.html">The New York Times</a></p>
+                    <p>Redesigned by Benjamin Rhine</p>
+
+                </div>
+
+                <div class="reading-width">
+
+                    <p id="nevada">In the minutes before sunrise in Mound House, Nev., Chantz Rivera, bundled in a high-visibility yellow-green coat, climbed out of the blue tent where he’d spent the night, just off the shoulder of U.S. Route 50.</p>
+
+                    <p>It was a chilly morning in the high desert. The sky lightened and mountains appeared on the horizon. He would soon be crossing through the Sierra Nevada foothills, walking with his shopping cart full of belongings.</p>
+
+                    <p>Rivera, 29, is slight of build, bearded and handsome, with a Bronx accent. He was born and raised in the Gun Hill Houses, a New York City Housing Authority complex in the Williamsbridge neighborhood of the Bronx.</p>
+
+                    <p>He had spent his whole life in the city, and earlier this year, he had been feeling stuck. So he’d started walking. That was four and a half months ago.</p>
+
+                    <p>On this day, his destination was Carson City, just seven miles away and downhill — light work for Rivera, who had been walking 20 to 25 miles a day. He would sleep in a motel for the first time in a few nights.</p>
+
+                    <p>He held up his phone and filmed himself, the tent and the busy road.</p>
+
+                    <p>“Day 135!” he said with a grin, speaking to his online following, which had grown to around 60,000 since hitting the road. “We out here!”</p>
+
+                    <p>He ducked back into the tent and gathered his bedding, camera and pillow. He retrieved the cart from where he had parked it, near a reflector post on the roadside.</p>
+
+                    <p>Then he put on his headphones, cued up Meek Mill and headed west along the shoulder of Route 50 as cars and trucks flew past.</p>
+
+                </div>
+
+                <div class="graphic-container" id="route">
+
+                    <iframe title="Rivera's journey across America"
+                        aria-label="Locator map"
+                        id="datawrapper-chart-Gp9bN"
+                        src="https://datawrapper.dwcdn.net/Gp9bN/1/"
+                        height="386"
+                        data-external="1">
+                    </iframe>
+
+                </div>
+
+                <div class="reading-width">
+
+                    <h2>‘Even When I Was Leaving, I Was Hesitating’</h2>
+
+                    <p>The American phrase “Go West, young man” is almost 200 years old — credited to the famed newspaper man Horace Greeley — and there is a long history, from John Steinbeck’s Tom Joad to Jack Kerouac, of young men heading out to the frontier, to discover the country and themselves.</p>
+
+                    <p>For Rivera, it was a way to turn things around.</p>
+
+                </div>
+
+                <div class="row media-block" id="new-york">
+
+                    <div class="col-12">
+
+                        <figure>
+                            <img src="images/bronx.png" alt="Rivera poses in front of the New York City skyline">
+                            <figcaption>Rivera poses in front of the New York City skyline. Instagram/@yo.mula</figcaption>
+                        </figure>
+
+                    </div>
+
+                    <div class="col-12">
+
+                        <p>He tries his best to see silver linings. Growing up, his father worked, and his mother used drugs, but he considered himself lucky to have two parents. He wasn’t great at basketball, but he still played every day, even when there was snow on the ground.</p>
+
+                        <p>But as he entered the work force after graduating from high school in 2015, it was harder for him to find upsides.</p>
+
+                        <p>He worked at a warehouse. Then as a door-to-door salesman. Then as a dishwasher for a catering company — $20 an hour, no benefits, no path up the ladder.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="reading-width">
+
+                    <p>“I’m working and I’m paying the bills and then I still can’t afford much,” he remembers thinking. “I can’t do nothing. I’m just stuck here.”</p>
+
+                    <p>He thought joining the Army could be a way to leave. See the world a bit, get paid for it. But he knew he had a record — “weed charges, disorderly conduct, a bunch of misdemeanors.” The military recruiter denied him, he said. By April, Rivera was wandering around New York, unemployed and wondering what to do.</p>
+
+                    <p>If you don’t have a job in this country, he said in a video on Instagram, “You might as well be dead.”</p>
+
+                    <p>“Because what are we living for?” he continued. “To keep struggling and striving and working so the next man can have money?”</p>
+
+                    <p>Rivera had about $500 to his name. He spent it on a tent, a sleeping bag and a backpack, and filled it with supplies — water, granola bars, a big jar of peanut butter, portable chargers and a survival kit complete with first-aid supplies. And bear spray and a machete, for protection.</p>
+
+                    <p>His bag was too heavy, so he bought a foldable grocery cart.</p>
+
+                    <p>His parents gave him $250. It was all the money he had.</p>
+
+                    <p>“The hardest part was definitely leaving,” he said. “Even when I was leaving, I was hesitating,” he continued. “I’m walking around with the bag on, everything in the bag, walking back and forth down my hallway — like, am I gonna be walking like this?”</p>
+
+                </div>
+
+                <div class="pull-quote">
+
+                    <blockquote>
+                        “The hardest part was definitely leaving.”
+                    </blockquote>
+
+                    <cite>— Chantz Rivera</cite>
+
+                </div>
+
+                <div class="reading-width">
+
+                    <p>He left a few days after his 29th birthday.</p>
+
+                    <p>That first day, not far past Tarrytown, the grocery cart broke. Rivera replaced it and kept going. He slept on a bench in a railway station that night. The next day, he said, a man saw him and asked if he was homeless.</p>
+
+                    <p>“No,” he replied, “I’m walking across America.”</p>
+
+                    <h2>‘You Doing All Right?’</h2>
+
+                    <p>Rivera had never hiked before. He’d never been camping. For his trip across the United States, he chose the most direct route the map showed — which mostly meant walking on highway shoulders, drowning out the car traffic with his big headphones on. (His playlist included a lot of rap — Future, A Boogie, Lil Durk, Young Thug, Kodak Black — but for motivation he also liked to play Kate Bush’s “Running Up That Hill.”)</p>
+
+                    <p>“In the beginning, everything was hurting,” Rivera said. “I was so cramped and sore and my knees hurt,” he added. “I was literally limping for like a week.”</p>
+
+                    <p id="new-jersey">In New Jersey, his tent fell out of the cart he was pulling without him noticing, and he had to backtrack to find it.</p>
+
+                    <p id="pennsylvania">In Pennsylvania, it was too hot to sleep with the rain tarp on, and the forecast looked clear, but it ended up raining and he got soaked.</p>
+
+                    <p>During those first few days, he did think about turning back. But he’d talk himself out of it.</p>
+
+                </div>
+
+
+                <div class="reading-width">
+
+                    <p>His second cart broke — then his third, then his fourth.</p>
+
+                    <p>He would replace them at supermarkets or big box stores, which — along with gas stations — is where Rivera would use the bathroom and resupply. Powerade was a staple, as were 15-count boxes of individually wrapped peanut butter and jelly Uncrustables sandwiches. Those could be breakfast for two weeks.</p>
+
+                    <p>He began to develop routines. When possible, he would line up his walking schedule so that sundown corresponded with his arrival in a town, where he’d find a cheap motel to stay for the night. If he arrived early enough, he would take in whatever sights there were to see — statues, monuments, museums, rivers, railroad tracks. If he slept in a motel, he’d stay in the room until the very last minute before checkout, maximizing his bed and bathroom time.</p>
+
+                    <p>Sometimes he would find himself between towns at sunset. On those nights he would sleep on a bench or at a bus stop, or set up his tent in a field or a park — or in a liminal space behind a church, gas station, fast-food joint or a Walmart.</p>
+
+                    <p id="indiana">“You doing all right?” a law enforcement officer in Indiana asked.</p>
+
+                    <p>“We got a call that you were pulling a cart and looked exhausted,” the officer continued. “Just wanted to make sure you were all right.”</p>
+
+                    <p>“Yeah, I’m good,” Rivera said. “I’m walking across America.”</p>
+
+                    <p>Getting stopped by police officers or state troopers also became routine. It happened in almost every state, he said, often multiple times a day. Sometimes the officers would drive him to the next county, or to a road they deemed safer for pedestrians.</p>
+
+                    <p>Because of his brown skin, people commenting on his posts warned him about racism and sundown towns, but Rivera found warmth and hospitality instead. “I went through a lot of small towns that was nothing but white people,” he said. “And I got love — like, they showed me love.”</p>
+
+                    <p id="ohio">In Ohio, a pastor picked him up and gave him a lift to a motel. (Unlike some extreme walkers, Rivera was not a purist; he accepted a few short rides when offered.)</p>
+
+                    <p>In Indiana, a woman gave him a bottle of water and some beef jerky, and a man brought him ice, water and iced tea.</p>
+
+                </div>
+
+                <figure class="wide-photo media-block" id="illinois">
+
+                    <img src="images/illinois.png" alt="A photo of a Rivera posing in front of a sign that says 'Welcome to Illinois'">
+
+                    <figcaption>Rivera crossed into Illinois on day 56 of his journey. Instagram/@yo.mula</figcaption>
+
+                </figure>
+
+                <div class="reading-width">
+
+                    <p id="missouri">In Missouri, two guys noticed the wheel of his cart was wobbling. The men drove Rivera and his cart to their garage. “We’ll put a Band-Aid on this thing,” one of the men said as he repaired the wheel with thick black tape.</p>
+
+                    <p id="colorado">In Colorado, a reporter at a radio station interviewed Rivera and gifted him a pair of white and red Nike Cortez sneakers — the same ones Tom Hanks had worn in the movie “Forrest Gump.”</p>
+
+                </div>
+
+                <div class="graphic-container" id="progress">
+
+                    <iframe title="Chantz Rivera’s travel progress"
+                        aria-label="Line chart"
+                        id="datawrapper-chart-bLHWL"
+                        src="https://datawrapper.dwcdn.net/bLHWL/1/"
+                        height="507"
+                        data-external="1">
+                    </iframe>
+
+                </div>
+
+                <div class="reading-width">
+
+                    <p>Unlike Forrest Gump, Rivera did not inspire people to actually join him on the road, but more and more people began to follow him online. Some of the hospitality he encountered was surely spontaneous, but other times it came from people who had seen what he was trying to do and wanted to help him succeed.</p>
+
+                    <p>When he hit Nevada, a woman named Jennifer commented on one of his posts: “You near Fallon yet? Got a home-cooked meal for you.” Rivera wrote back: “I NEED THAT!” Sure enough, Jennifer and her husband, Matt, let Rivera pitch his tent on their property, he said, and fed him mac and cheese, steak, ribs and potatoes.</p>
+
+                    <p>Usually, people go to New York to find fame — for Rivera, leaving town is what did it.</p>
+
+                    <p>Back home, his journey became news: He did a phone interview with Hell Gate, the New York news site. And he told The Bronx Times about how the kindness he’d encountered had surprised him: “Being in the city, you think everybody’s just, like, for himself.”</p>
+
+                    <p>His followers prodded him to work out a way to let people send him money. Rivera waved away that suggestion at first, but he eventually relented and set up a GoFundMe account that raised more than $10,000.</p>
+
+                    <p>Mitchell Hulse, a researcher in New York, gave $10 after reading Rivera’s interview on Hell Gate. “I think when somebody pulls something like this off,” Hulse said, “it can show you your own capability.”</p>
+
+                    <p>Nev Schulman, one of the hosts of the MTV show “Catfish,” donated $300.</p>
+
+                    <p>“He’s a young Black man from the Bronx taking on something incredibly ambitious,” Schulman said. “And I think there’s real value in helping people from communities that have historically had to work harder to have their stories heard.”</p>
+
+                    <p>“What he’s doing,” he added, “is bigger than just walking across the country.”</p>
+
+                    <h2>‘You Need to Have a Reason?’</h2>
+
+                    <p>For those not accustomed to traveling major roadways on foot: The trek from Mound House to Carson City is far from peaceful. The traffic whizzed by on the multilane Lincoln Highway, so loud it made talking impossible. Gusts of brisk desert wind blew this way and that, and the whole situation felt, frankly, dangerous.</p>
+
+                    <p>But Rivera seemed unperturbed. He just kept pushing his cart — past an auto body shop, a self-storage business, and then gas stations, thrift stores, pizza places. Before long he spotted the Nevada State Capitol Building.</p>
+
+                    <p>He parked his cart on a path, and entered the grand wooden doors.</p>
+
+                    <p>“Is the governor here?” he asked a woman behind a desk in the office. “I want to meet him. I’m walking across America!”</p>
+
+                    <p>The governor was not available. Rivera went upstairs and browsed the small museum, which featured exhibits about Nevada’s mining history and Native American heritage. “Oh, that’s the ram!” he said when he saw a taxidermy bighorn sheep kneeling in the corner of the museum. “I seen one of these in person! In real life.”</p>
+
+                    <p>Before embarking on the walk, he had left New York only twice — once to Florida, for a week, and another time to Washington, D.C., for a weekend.</p>
+
+                    <p>Now he had seen Amish people with buggies. He had seen sheep, cows, horses, an attraction described as the world’s largest Czech egg. He had seen incredible desert sunsets, snow-capped mountain landscapes, the most stars he’d ever seen in his life. He had discovered that true happiness could be found alone beneath the stars in Colorado.</p>
+
+                </div>
+
+                <figure class="wide-photo media-block" id="utah">
+
+                    <img src="images/utah.png" alt="An imange of Rivera posing in front of a sign that says 'Welcome to Utah'">
+
+                    <figcaption>Rivera crossed into Utah on day 114 of his journey, close to the popular Dinosaurland attraction. Instagram/@yo.mula</figcaption>
+
+                </figure>
+
+                <div class="reading-width">
+
+                    <p>“People are like, What are you doing?” Rivera said. “What are you doing it for? When I tell them I’m walking across America — ‘Oh, what’s your reason?’ You need to have a reason?</p>
+
+                    <p>“I just want to be free. I’m just walking because I’m using my free will. That’s it.”</p>
+
+                </div>
+
+                <div class="pull-quote">
+
+                    <blockquote>
+                        “I just want to be free. I’m just walking because I’m using my free will. That’s it.”
+                    </blockquote>
+
+                    <cite>— Chantz Rivera</cite>
+
+                </div>
+
+                <div class="reading-width">
+
+                    <p>After lunch, he went back to the Capitol building to check again if the governor was available.</p>
+
+                    <p>“He’s in Vegas,” an officer posted in the lobby said.</p>
+
+                    <p>“Oh, he’s at the craps table, huh? He’s gambling it all away?”</p>
+
+                    <p>The officer laughed.</p>
+
+                    <p>Afterward, Rivera made his way to a Motel 6. He had prepaid for a room that was on the ground floor, so he could wheel his cart inside. He hadn’t let the motel know he had a cart.</p>
+
+                    <p id="kansas">“Sometimes they say ‘no carts,’” he said. “The motel lady in Kansas was actually saying, ‘Homeless people come all the time’ and this and that.” That had upset him a bit. He couldn’t believe some places would turn people away because of a shopping cart. “I’m not homeless, you know? Why are you discriminating? Judging me.”</p>
+
+                    <p>And so he tried to keep a low profile as he pushed the rattling shopping cart through the door of his room. The next day he would be walking uphill to his final state.</p>
+
+                </div>
+
+                <div class="graphic-container" id="context">
+
+                    <p>Third Datawrapper graphic goes here.</p>
+
+                </div>
+
+                <div class="reading-width">
+
+                    <h2 id="california">‘More Free Than I Was’</h2>
+
+                    <p>Two weeks later, Mr. Rivera stood on a rocky shore and pointed his camera across the bay at a distant skyline.</p>
+
+                    <p>“I ain’t gonna lie, I think that’s San Francisco, bro,” he said in a video he posted to social media.</p>
+
+                    <p>Just shy of the Golden Gate Bridge, he stood on his cart and filmed a mailing label stuck to a road sign. In the “to” field, in black marker, it said: “WALK ACROSS AMERICA COMPLETE DAY 149!!”</p>
+
+                </div>
+
+                <figure class="wide-photo media-block">
+
+                    <img src="images/california.png" alt="A photograph of a 'Welcome to Sacramento' sign taken by Rivera">
+
+                    <figcaption>Rivera crossed into California after 149 days. After his arrival, Rivera explored other parts of the state including Sacremento and Los Angeles. Instagram/@yo.mula</figcaption>
+
+                </figure>
+
+                <div class="reading-width">
+
+                    <p>The next day, in San Francisco, someone stole his portable chargers and survival kit from his cart while he was using the restroom at a McDonald’s on Fillmore Street.</p>
+
+                    <p>Rivera didn’t care about the kit, but he’d stored a memory card and a flash drive in a pocket of that bag. Some videos he’d filmed were now lost.</p>
+
+                    <p>Perhaps the greater loss was that his walk was over. Over the phone, he sighed but said he felt relatively calm about everything, even the missing belongings. “In a way, I feel more free than I’ve felt, ever,” he said.</p>
+
+                    <p>The plan now was to spend a few weeks in California before flying home to New York.</p>
+
+                    <p>But he was already thinking about his next big walk. Europe, maybe. The language barrier would be a new challenge, but he felt he could figure it out.</p>
+
+                    <p>“You know, even if I do feel stuck, I’m more comfortable leaving now,” Rivera said.</p>
+
+                    <p>“I’m not scared or nervous or anything to just up and go — because I did that.”</p>
+
+                </div>
+
+            </div>
+
         </article>
 
         <footer id="footer">
@@ -99,8 +442,8 @@
 
     </main>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
 
 </body>
 
