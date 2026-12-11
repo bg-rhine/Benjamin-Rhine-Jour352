@@ -1,0 +1,98 @@
+:root {
+    --color-background: #F7F5EF;
+    --color-secondary: #EAE7DF;
+    --color-text: #20231F;
+    --color-accent: #52624B;
+    --color-highlight: #B35C39;
+    --color-white: #FFFFFF;
+
+    --font-heading: 'Libre Baskerville', serif;
+    --font-body: 'Manrope', sans-serif;
+
+    --space-xs: 8px;
+    --space-sm: 16px;
+    --space-md: 32px;
+    --space-lg: 64px;
+    --space-xl: 96px;
+
+    --sidebar-width: 180px;
+    --article-width: 1200px;
+    --reading-width: 720px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(40px, 6vw, 80px);
+}
+
+h2 {
+    font-size: clamp(28px, 4vw, 44px);
+}
+
+h3 {
+    font-size: 24px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: var(--color-accent);
+}
+
+figcaption {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+#journey-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: var(--sidebar-width);
+    height: 100vh;
+    background-color: var(--color-secondary);
+    z-index: 100;
+}
+
+#main-content {
+    margin-left: var(--sidebar-width);
+    min-height: 100vh;
+}
+
+@media (max-width: 767px) {
+    #journey-sidebar {
+        display: none;
+    }
+
+    #main-content {
+        margin-left: 0;
+    }
+
+    body {
+        font-size: 16px;
+    }
+}
